@@ -418,7 +418,7 @@ Une condition suit le mot clé If qui peut être
 - **IfNotEmpty NomDeVariable :** qui retourne vrai si la variable existe et qu'elle a une valeur assignée
 - **Exists NomDeFichier :** qui retourne vrai si le fichier existe
 - **IsFile Chemin :** qui retourne vrai si le chemin est un  fichier 
-- **IsDirPathname :* qui retourne vrai sir le chemin est un nom de répertoire
+- **IsDirPathname :** qui retourne vrai sir le chemin est un nom de répertoire
 
 Les opérateurs de comparaisons sont : 
 
@@ -473,7 +473,7 @@ Les if imbriqués sont quant à eux autorisés.
 
 
 L'expression GoTo permet de continuer à une ligne que l'on repère par une étiquette
-ou par un numéro de ligne si on utiliose les numéros de lignes.
+ou par un numéro de ligne si on utilise les numéros de lignes.
 
 
 On peut placer une étiquette quelques part dans la liste des commandes par
@@ -488,6 +488,10 @@ Label Etiquette1
 - Les numéros de lignes que l'on peut entrer optionnellement peuvent être utilisée
 dans un GoTO mais il faut alors veiller à ne pas avoir deux numéros de ligne
 identiques.
+
+La commande Goto provoque un saut à l'étiquette donnée en argument. Si cette
+étiquette est dans une boucle, un message d'erreur peut être émis
+
 
 
 
