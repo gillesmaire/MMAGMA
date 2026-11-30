@@ -26,6 +26,7 @@ set (CHAPTERS
               ${MD_DIR}/les-variables.md
               ${MD_DIR}/les-fonctions.md
               ${MD_DIR}/les-boucles.md
+              ${MD_DIR}/les-plugins.md
               ${MD_DIR}/les-sequences.md
               ${MD_DIR}/volumes-et-dynamiques.md
               ${MD_DIR}/la-piste-solo.md
